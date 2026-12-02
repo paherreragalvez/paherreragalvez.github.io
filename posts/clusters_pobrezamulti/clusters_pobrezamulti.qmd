@@ -232,12 +232,6 @@ legend("bottomleft",
 
 Por último, se muestra la distribución geográfica de los clusters identificados. La parte izquierda del mapa incluye desde la Región de Arica y Parinacota, hasta la Región del Ñuble. Por su parte la parte derecha del mapa comprende desde la Región del Bío-bío hasta Magallanes.
 
-- Un primer análisis permite observar que las 34 comunas del primer cluster (con alta vulnerabilidad en salud y trabajo), se concentran en la mitad norte del país.
-
-- El segundo grupo y más grande con 57 comunas (especialmente vulnerable en educación y poco vulnerable en salud), se concentra en la mitad sur del país.
-
-- Por último, las 48 comunas del tercer cluster, que arrojan los niveles más bajos de vulnerabilidad en educación, trabajo y en vivienda, están presentes de manera bastante pareja en todo el territorio.
-
 ```{r}
 # IMPORTAR MAPAS PAÍSES ########################################################
 

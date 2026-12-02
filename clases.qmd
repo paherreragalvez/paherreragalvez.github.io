@@ -1,5 +1,14 @@
 ---
 title: "Docencia y Talleres"
+format:
+  html:
+    include-in-header:
+      text: |
+        <style>
+        p {
+          text-align: justify;
+        }
+        </style>
 resources:
   - docs/clases/*.pdf
 ---

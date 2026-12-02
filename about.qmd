@@ -1,9 +1,24 @@
 ---
-title: "About"
+title: "Sobre mi"
+format:
+  html:
+    include-in-header:
+      text: |
+        <style>
+        p {
+          text-align: justify;
+        }
+        </style>
 ---
 
-About this site
+Soy Pablo Herrera, economista y analista de datos con experiencia en el sector público, consultoría, investigación aplicada y docencia en estadística en Chile y Alemania.
 
-```{r}
-1 + 1
-```
+Estudié Ingeniería Comercial con mención en Economía en la Universidad de Chile, un Diplomado en Big Data y Ciencia de Datos en la Pontificia Universidad Católica de Chile, y un Magíster en Protección Social en la Universidad de Ciencias Aplicadas Bonn-Rhein-Sieg (Alemania), donde investigué la adopción y gobernanza de inteligencia artificial en el sector público.
+
+En mi trayectoria he trabajado con datos tanto para contextos aplicados (creando indicadores de gestión y de monitoreo de programas), como en contextos de investigación (caracterizaciones, análisis estadístico, modelamiento econométrico y de machine learning).
+
+Además de tareas de análisis, he optimizado la gestión de datos y he automatizado la obtención de indicadores y la generación de reportes. Para lo anterior, he trabajado con R, Python, Stata, SQL y Power BI.
+
+Si bien, mi mayor fuerte es el análisis cuantitativo, recientemente he puesto en práctica métodos de análisis cualitativo para estructurar diagnósticos y recomendaciones técnicas. Mi tesis de magíster utilizó metodologías mixtas para investigar la adopción y gobernanza de IA en gobiernos de países sub desarrollados, complementando el análisis de literatura con dos estudios de caso en Chile y en Colombia.
+
+En este sitio comparto algunos de mis proyectos de análisis de datos, material docente y otros documentos que he elaborado durante mi formación de posgrado.

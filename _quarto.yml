@@ -8,10 +8,12 @@ website:
     left:
       - href: index.qmd
         text: Inicio
-      - href: repositorio.qmd
+      - href: portafolio.qmd
         text: Portafolio
       - href: clases.qmd
         text: Docencia  
+      - href: about.qmd
+        text: Sobre mi
 #    - href: blog.qmd
 #        text: Blog
 #      - href: tutoriales.qmd

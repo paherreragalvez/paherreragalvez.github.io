@@ -1,6 +1,14 @@
 ---
-title: "Repositorio de Trabajos"
-
+title: "Portafolio de Trabajos"
+format:
+  html:
+    include-in-header:
+      text: |
+        <style>
+        p {
+          text-align: justify;
+        }
+        </style>
 resources:
   - docs/*.pdf
 ---
@@ -15,8 +23,8 @@ Esta sección incluye distintos productos que sirven como portafolio de mi traba
 
 Diplomado con foco principal en trabajo con datos utilizando R y técnicas de Machine Learning.
 
-- Identificación de valores atípicos y uso de **regresiones** para predicción del PIB de 188 economías. \[[PDF](docs/docs_diplo_min01.pdf)\]
-- Uso de **árboles de decisión** y **KNN** para generar clasificación de riesgo de clientes bancarios. \[[PDF](docs/docs_diplo_min02.pdf)\]
+- Uso de regresiones para predicción del PIB e identificación de valores atípicos. \[[PDF](docs/docs_diplo_min01.pdf)\]
+- Uso de árboles de decisión y K-Vecino más cercano (KNN) para generar clasificación de riesgo de clientes bancarios. \[[PDF](docs/docs_diplo_min02.pdf)\]
 
 ### Magíster en Protección Social
 
