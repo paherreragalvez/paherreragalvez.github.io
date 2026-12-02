@@ -14,6 +14,7 @@ website:
         text: Docencia  
       - href: about.qmd
         text: Sobre mi
+  
 #    - href: blog.qmd
 #        text: Blog
 #      - href: tutoriales.qmd
