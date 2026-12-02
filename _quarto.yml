@@ -13,8 +13,7 @@ website:
       - href: clases.qmd
         text: Docencia  
       - href: about.qmd
-        text: Sobre mi
-  
+        text: Sobre mi  
 #    - href: blog.qmd
 #        text: Blog
 #      - href: tutoriales.qmd
