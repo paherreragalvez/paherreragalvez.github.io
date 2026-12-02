@@ -7,6 +7,13 @@ categories: [Estadística, Machine Learning, Clusters]
 format:
   html:
     code-tools: false
+    include-in-header:
+      text: |
+        <style>
+        p {
+          text-align: justify;
+        }
+        </style>
 execute:
   echo: false
   warning: false
@@ -314,6 +321,12 @@ mapa_sur   <- chile_gd3_cod |> filter(nombre_region %in% regiones_sur)   |> crea
   ) &
   theme(legend.position = "right")
 ```
+
+- Un primer análisis permite observar que las 34 comunas del primer cluster (con alta vulnerabilidad en salud y trabajo), se concentran en la mitad norte del país.
+
+- El segundo grupo y más grande con 57 comunas (especialmente vulnerable en educación y poco vulnerable en salud), se concentra en la mitad sur del país.
+
+- Por último, las 48 comunas del tercer cluster, que arrojan los niveles más bajos de vulnerabilidad en educación, trabajo y en vivienda, están presentes de manera bastante pareja en todo el territorio.
 
 ```{r}
 
